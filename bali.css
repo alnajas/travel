@@ -1,0 +1,17 @@
+*{
+    padding: 0;
+    margin: 0;
+
+}
+.home-page{
+    height: 700px;
+    width: 100%;
+    background-image: url('http://1.bp.blogspot.com/-Ajzj0qm_POw/U2_QQpO7w-I/AAAAAAAAOVY/LJWuM3EyJE4/s1600/Viceroy-Bali-resort.jpg');
+    background-size: cover;
+}
+.row{
+    width: 100%;
+}
+.history{
+    width: 500px;
+}

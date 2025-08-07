@@ -1,0 +1,17 @@
+*{
+    padding: 0;
+    margin: 0;
+
+}
+.home-page{
+    height: 600px;
+    width: 100%;
+    background-image: url('https://cdn.pixabay.com/photo/2021/01/08/06/32/cafe-5899078_1280.jpg');
+    background-size: cover;
+}
+.row{
+    width: 100%;
+}
+.history{
+    width: 500px;
+}
